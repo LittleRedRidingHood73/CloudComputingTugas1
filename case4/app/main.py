@@ -68,7 +68,7 @@ class JokeHandler(BaseHTTPRequestHandler):
             conn.close()
 
             html = "<html><head><title>Chuck Norris Jokes</title></head><body>"
-            html += f"<h1>Chuck Norris Jokes ({os.environ.get('DELAY', 60)} seconds)</h1>"
+            html += f"<h1>Chuck Norris Jokes ({os.environ.get('DELAY', 60)} seconds delay)</h1>"
             html += "<ul>"
             for joke in jokes:
                 html += f"<li>{joke[0]} <small>({joke[1]})</small></li>"
